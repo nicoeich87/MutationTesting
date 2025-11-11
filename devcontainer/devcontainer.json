@@ -1,0 +1,35 @@
+{
+    "name": "Mutation Testing C++ Environment",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/workspace,type=bind"
+    ],
+    "runArgs": [
+        "--hostname=mutation-testing-dev"
+    ],
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "C_Cpp.intelliSenseEngine": "disabled",
+                "clangd.path": "/usr/bin/clangd",
+                "cmake.configureOnOpen": true,
+                "coverage-gutters.showLineCoverage": true
+            },
+            "extensions": [
+                "llvm-vs-code-extensions.vscode-clangd",
+                "ms-vscode.cmake-tools",
+                "ryanluker.vscode-coverage-gutters",
+                "xaver.clang-format",
+                "ms-vscode.cpptools"
+            ]
+        }
+    },
+    "containerEnv": {
+        "CC": "clang",
+        "CXX": "clang++"
+    },
+    "remoteUser": "vscode",
+    "workspaceFolder": "/workspace"
+}

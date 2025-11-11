@@ -1,0 +1,10 @@
+mutators:
+  - cxx_bitwise
+  - cxx_comparison
+  - cxx_arithmetic
+  - cxx_boundary
+  - cxx_calls
+excludePaths:
+  - gtest
+  - gmock
+  - test

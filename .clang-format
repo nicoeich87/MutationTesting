@@ -1,0 +1,16 @@
+---
+# Simplified C++ style based on GNU Style Guide with minimal customization
+BasedOnStyle: LLVM
+
+# Key customizations from default GNU style
+IndentWidth: 2
+ColumnLimit: 130
+PointerAlignment: Left
+AlwaysBreakTemplateDeclarations: true
+
+# Additional important preferences
+FixNamespaceComments: true
+IndentCaseLabels: true
+MaxEmptyLinesToKeep: 1
+---
+
